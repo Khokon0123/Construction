@@ -1,0 +1,15 @@
+.DS_Store
+.vscode/
+.idea/
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+*.log
+Thumbs.db
+NN-pictures/
+docs/
+.playwright-mcp/
